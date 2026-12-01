@@ -286,3 +286,4 @@
 {"at":"2026-11-30T02:51:07.804Z","event":"settle","id":"mx1wf84uvbah","ticker":"KXBTCD-26NOV2917-T59999.99","paid":0,"pnl":-25}
 {"at":"2026-11-30T02:51:07.879Z","event":"settle","id":"mx2cqscbbss9","ticker":"KXBTCD-26NOV2917-T59499.99","paid":1,"pnl":70.01187648456057}
 {"at":"2026-12-01T03:02:47.866Z","event":"settle","id":"mx2cqscbhjq1","ticker":"KXETHD-26NOV3017-T1679.99","paid":1,"pnl":11.998230004676579}
+{"at":"2026-12-01T20:51:15.429Z","event":"open","id":"mx569f8l84r7","mode":"paper","openedAt":"2026-12-01T20:51:15.429Z","venue":"kalshi","coin":"btc","ticker":"KXBTCD-26DEC0117-T60749.99","label":"BTC above $60,750","side":"yes","K":60749.99,"w":null,"closes":1796162400,"expiry":null,"price":0.21,"cost":0.221613,"fair":0.273436221665175,"edge":0.051823221665175,"units":112.80926660439594,"stake":25,"S":60520.93,"sigma":0.5511397586568793,"marketVol":0.38468565056311144,"legs":null}

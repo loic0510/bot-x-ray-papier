@@ -53,6 +53,30 @@
     "buy ETHA 2026-11-27 47 put",
     "sell ETHA 2026-11-27 45 put"
    ]
+  },
+  {
+   "id": "mx569f8l84r7",
+   "mode": "paper",
+   "openedAt": "2026-12-01T20:51:15.429Z",
+   "venue": "kalshi",
+   "coin": "btc",
+   "ticker": "KXBTCD-26DEC0117-T60749.99",
+   "label": "BTC above $60,750",
+   "side": "yes",
+   "K": 60749.99,
+   "w": null,
+   "closes": 1796162400,
+   "expiry": null,
+   "price": 0.21,
+   "cost": 0.221613,
+   "fair": 0.273436221665175,
+   "edge": 0.051823221665175,
+   "units": 112.80926660439594,
+   "stake": 25,
+   "S": 60520.93,
+   "sigma": 0.5511397586568793,
+   "marketVol": 0.38468565056311144,
+   "legs": null
   }
  ],
  "closed": [
