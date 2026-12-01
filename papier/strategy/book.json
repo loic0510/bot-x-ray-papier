@@ -53,30 +53,6 @@
     "buy ETHA 2026-11-27 47 put",
     "sell ETHA 2026-11-27 45 put"
    ]
-  },
-  {
-   "id": "mx2cqscbhjq1",
-   "mode": "paper",
-   "openedAt": "2026-11-29T21:29:24.731Z",
-   "venue": "kalshi",
-   "coin": "eth",
-   "ticker": "KXETHD-26NOV3017-T1679.99",
-   "label": "ETH above $1,680",
-   "side": "no",
-   "K": 1679.99,
-   "w": null,
-   "closes": 1796076000,
-   "expiry": null,
-   "price": 0.66,
-   "cost": 0.675708,
-   "fair": 0.730227774264793,
-   "edge": 0.05451977426479304,
-   "units": 36.99823000467658,
-   "stake": 25,
-   "S": 1647.69,
-   "sigma": 0.6145129138370244,
-   "marketVol": 0.7490919176539141,
-   "legs": null
   }
  ],
  "closed": [
@@ -4059,6 +4035,34 @@
    "back": 95.01187648456057,
    "pnl": 70.01187648456057,
    "settledAt": "2026-11-30T02:51:07.879Z"
+  },
+  {
+   "id": "mx2cqscbhjq1",
+   "mode": "paper",
+   "openedAt": "2026-11-29T21:29:24.731Z",
+   "venue": "kalshi",
+   "coin": "eth",
+   "ticker": "KXETHD-26NOV3017-T1679.99",
+   "label": "ETH above $1,680",
+   "side": "no",
+   "K": 1679.99,
+   "w": null,
+   "closes": 1796076000,
+   "expiry": null,
+   "price": 0.66,
+   "cost": 0.675708,
+   "fair": 0.730227774264793,
+   "edge": 0.05451977426479304,
+   "units": 36.99823000467658,
+   "stake": 25,
+   "S": 1647.69,
+   "sigma": 0.6145129138370244,
+   "marketVol": 0.7490919176539141,
+   "legs": null,
+   "paid": 1,
+   "back": 36.99823000467658,
+   "pnl": 11.998230004676579,
+   "settledAt": "2026-12-01T03:02:47.866Z"
   }
  ]
 }
