@@ -125,6 +125,30 @@
    "sigma": 0.8678740563349853,
    "marketVol": 1.2594361167428731,
    "legs": null
+  },
+  {
+   "id": "mx8st519bzuj",
+   "mode": "paper",
+   "openedAt": "2026-12-04T09:45:45.405Z",
+   "venue": "kalshi",
+   "coin": "eth",
+   "ticker": "KXETHD-26DEC0417-T1459.99",
+   "label": "ETH above $1,460",
+   "side": "yes",
+   "K": 1459.99,
+   "w": null,
+   "closes": 1796421600,
+   "expiry": null,
+   "price": 0.86,
+   "cost": 0.868428,
+   "fair": 0.9438610116475078,
+   "edge": 0.07543301164750782,
+   "units": 28.787648486690895,
+   "stake": 25,
+   "S": 1547.52,
+   "sigma": 0.9698860116466761,
+   "marketVol": 1.392781607088191,
+   "legs": null
   }
  ],
  "closed": [
