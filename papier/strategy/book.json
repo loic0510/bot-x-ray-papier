@@ -125,6 +125,30 @@
    "sigma": 1.2046341665122393,
    "marketVol": 0.9045692020696443,
    "legs": null
+  },
+  {
+   "id": "mxeofov7fjir",
+   "mode": "paper",
+   "openedAt": "2026-12-08T12:29:56.515Z",
+   "venue": "kalshi",
+   "coin": "btc",
+   "ticker": "KXBTCD-26DEC0817-T46749.99",
+   "label": "BTC above $46,750",
+   "side": "no",
+   "K": 46749.99,
+   "w": null,
+   "closes": 1796767200,
+   "expiry": null,
+   "price": 0.22,
+   "cost": 0.232012,
+   "fair": 0.28715405978574426,
+   "edge": 0.05514205978574427,
+   "units": 107.7530472561764,
+   "stake": 25,
+   "S": 47828.74,
+   "sigma": 1.1915471224065772,
+   "marketVol": 0.8921670345588719,
+   "legs": null
   }
  ],
  "closed": [
