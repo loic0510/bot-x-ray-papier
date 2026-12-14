@@ -1,10 +1,10 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-13 16:35 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-14 06:43 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
-| 179 | 93 | $314.84 | 7.0 % | $621.77 | 4 | $100.00 |
+| 181 | 93 | $264.84 | 5.9 % | $630.43 | 4 | $100.00 |
 
 ## Positions ouvertes
 
@@ -12,13 +12,15 @@ Dernier passage : 2026-12-13 16:35 UTC. Argent fictif uniquement, aucun ordre r�
 |---|---|---|---|---|---|
 | 2026-10-30T17:21 | IBIT above $41 → $42 by 2026-11-30 | no | 0.31000000000000005 | $25.00 | 4.4 ¢ |
 | 2026-10-30T17:21 | ETHA above $45 → $47 by 2026-11-27 | no | 0.28 | $25.00 | 4.3 ¢ |
-| 2026-12-13T16:35 | BTC above $47,500 | no | 0.36 | $25.00 | 5.4 ¢ |
-| 2026-12-13T16:35 | BTC above $48,000 | yes | 0.22 | $25.00 | 4.7 ¢ |
+| 2026-12-14T06:43 | ETH above $1,450 | yes | 0.81 | $25.00 | 4.0 ¢ |
+| 2026-12-14T06:43 | ETH above $1,530 | no | 0.88 | $25.00 | 3.5 ¢ |
 
 ## 20 derniers trades réglés
 
 | Réglé le | Marché | Côté | Mise | Résultat |
 |---|---|---|---|---|
+| 2026-12-14T06:43 | BTC above $48,000 | yes | $25.00 | −$25.00 |
+| 2026-12-14T06:43 | BTC above $47,500 | no | $25.00 | −$25.00 |
 | 2026-12-12T11:00 | BTC above $46,000 | no | $25.00 | −$25.00 |
 | 2026-12-12T11:00 | BTC above $45,500 | no | $25.00 | −$25.00 |
 | 2026-12-12T11:00 | ETH above $1,420 | no | $25.00 | −$25.00 |
@@ -37,8 +39,6 @@ Dernier passage : 2026-12-13 16:35 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-12-08T01:52 | BTC above $45,250 | no | $25.00 | −$25.00 |
 | 2026-12-07T02:42 | ETH above $1,270 | no | $25.00 | −$25.00 |
 | 2026-12-06T21:21 | BTC above $47,000 | yes | $25.00 | −$25.00 |
-| 2026-12-06T21:21 | BTC above $46,200 | no | $25.00 | $70.01 |
-| 2026-12-06T21:21 | BTC above $46,100 | no | $25.00 | $93.37 |
 
 ## Ce passage
 
