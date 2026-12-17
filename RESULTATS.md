@@ -1,10 +1,10 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-17 14:14 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-17 19:01 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
-| 194 | 103 | $250.44 | 5.2 % | $653.89 | 5 | $125.00 |
+| 197 | 103 | $175.44 | 3.6 % | $660.44 | 5 | $125.00 |
 
 ## Positions ouvertes
 
@@ -12,14 +12,17 @@ Dernier passage : 2026-12-17 14:14 UTC. Argent fictif uniquement, aucun ordre r�
 |---|---|---|---|---|---|
 | 2026-10-30T17:21 | IBIT above $41 → $42 by 2026-11-30 | no | 0.31000000000000005 | $25.00 | 4.4 ¢ |
 | 2026-10-30T17:21 | ETHA above $45 → $47 by 2026-11-27 | no | 0.28 | $25.00 | 4.3 ¢ |
-| 2026-12-17T14:14 | ETH above $1,465 | no | 0.9 | $25.00 | 7.6 ¢ |
-| 2026-12-17T14:14 | ETH above $1,455 | no | 0.76 | $25.00 | 7.3 ¢ |
-| 2026-12-17T14:14 | ETH above $1,460 | no | 0.86 | $25.00 | 7.3 ¢ |
+| 2026-12-17T19:01 | BTC above $46,300 | yes | 0.23 | $25.00 | 5.4 ¢ |
+| 2026-12-17T19:01 | BTC above $46,000 | no | 0.28 | $25.00 | 5.2 ¢ |
+| 2026-12-17T19:01 | BTC above $46,500 | yes | 0.2 | $25.00 | 4.2 ¢ |
 
 ## 20 derniers trades réglés
 
 | Réglé le | Marché | Côté | Mise | Résultat |
 |---|---|---|---|---|
+| 2026-12-17T19:01 | ETH above $1,460 | no | $25.00 | −$25.00 |
+| 2026-12-17T19:01 | ETH above $1,455 | no | $25.00 | −$25.00 |
+| 2026-12-17T19:01 | ETH above $1,465 | no | $25.00 | −$25.00 |
 | 2026-12-17T07:08 | BTC above $44,500 | yes | $25.00 | $10.96 |
 | 2026-12-17T07:08 | BTC above $44,600 | yes | $25.00 | $18.31 |
 | 2026-12-17T07:08 | BTC above $44,400 | yes | $25.00 | $6.95 |
@@ -37,13 +40,10 @@ Dernier passage : 2026-12-17 14:14 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-12-14T06:43 | BTC above $47,500 | no | $25.00 | −$25.00 |
 | 2026-12-12T11:00 | BTC above $46,000 | no | $25.00 | −$25.00 |
 | 2026-12-12T11:00 | BTC above $45,500 | no | $25.00 | −$25.00 |
-| 2026-12-12T11:00 | ETH above $1,420 | no | $25.00 | −$25.00 |
-| 2026-12-11T04:24 | BTC above $49,250 | no | $25.00 | $54.44 |
-| 2026-12-11T04:24 | BTC above $49,000 | no | $25.00 | $66.42 |
 
 ## Ce passage
 
-3 nouvelle(s) position(s), 4 échéance(s) lue(s).
+3 nouvelle(s) position(s), 6 échéance(s) lue(s).
 - IBIT options: cdn.cboe.com answered 403: <!DOCTYPE html>
 <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
 <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
