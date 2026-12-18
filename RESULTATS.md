@@ -1,6 +1,6 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-17 22:44 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-18 01:47 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
