@@ -1,10 +1,10 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-19 01:27 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-19 06:38 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
-| 208 | 108 | $144.36 | 2.8 % | $696.88 | 5 | $125.00 |
+| 209 | 109 | $184.08 | 3.5 % | $699.40 | 4 | $100.00 |
 
 ## Positions ouvertes
 
@@ -14,12 +14,12 @@ Dernier passage : 2026-12-19 01:27 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-10-30T17:21 | ETHA above $45 → $47 by 2026-11-27 | no | 0.28 | $25.00 | 4.3 ¢ |
 | 2026-12-19T01:27 | ETH above $1,520 | no | 0.26 | $25.00 | 5.5 ¢ |
 | 2026-12-19T01:27 | ETH above $1,560 | yes | 0.35 | $25.00 | 5.0 ¢ |
-| 2026-12-19T01:27 | ETH above $1,550 | yes | 0.37 | $25.00 | 3.9 ¢ |
 
 ## 20 derniers trades réglés
 
 | Réglé le | Marché | Côté | Mise | Résultat |
 |---|---|---|---|---|
+| 2026-12-19T06:38 | ETH above $1,550 | yes | $25.00 | $39.71 |
 | 2026-12-19T01:27 | ETH above $1,495 | yes | $25.00 | $1.22 |
 | 2026-12-19T01:27 | BTC above $45,700 | no | $25.00 | $49.58 |
 | 2026-12-18T22:22 | BTC above $45,500 | no | $25.00 | −$25.00 |
@@ -39,11 +39,10 @@ Dernier passage : 2026-12-19 01:27 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-12-17T07:08 | BTC above $44,400 | yes | $25.00 | $6.95 |
 | 2026-12-17T01:06 | BTC above $41,750 | yes | $25.00 | $2.58 |
 | 2026-12-17T01:06 | ETH above $1,310 | yes | $25.00 | $3.48 |
-| 2026-12-17T01:06 | BTC above $45,000 | no | $25.00 | $6.19 |
 
 ## Ce passage
 
-3 nouvelle(s) position(s), 4 échéance(s) lue(s).
+0 nouvelle(s) position(s), 2 échéance(s) lue(s).
 - IBIT options: cdn.cboe.com answered 403: <!DOCTYPE html>
 <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
 <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->

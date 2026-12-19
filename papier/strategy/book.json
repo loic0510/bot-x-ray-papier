@@ -101,30 +101,6 @@
    "sigma": 0.8161488487452042,
    "marketVol": 0.5469629210456015,
    "legs": null
-  },
-  {
-   "id": "mxtqlwr9fjhj",
-   "mode": "paper",
-   "openedAt": "2026-12-19T01:27:18.549Z",
-   "venue": "kalshi",
-   "coin": "eth",
-   "ticker": "KXETHD-26DEC1821-T1549.99",
-   "label": "ETH above $1,550",
-   "side": "yes",
-   "K": 1549.99,
-   "w": null,
-   "closes": 1797645600,
-   "expiry": null,
-   "price": 0.37,
-   "cost": 0.386317,
-   "fair": 0.42514007528926884,
-   "edge": 0.038823075289268816,
-   "units": 64.7136936764367,
-   "stake": 25,
-   "S": 1548.14,
-   "sigma": 0.8161488487452042,
-   "marketVol": 0.608531402445998,
-   "legs": null
   }
  ],
  "closed": [
@@ -5955,6 +5931,34 @@
    "back": 26.224005454593136,
    "pnl": 1.2240054545931365,
    "settledAt": "2026-12-19T01:27:16.045Z"
+  },
+  {
+   "id": "mxtqlwr9fjhj",
+   "mode": "paper",
+   "openedAt": "2026-12-19T01:27:18.549Z",
+   "venue": "kalshi",
+   "coin": "eth",
+   "ticker": "KXETHD-26DEC1821-T1549.99",
+   "label": "ETH above $1,550",
+   "side": "yes",
+   "K": 1549.99,
+   "w": null,
+   "closes": 1797645600,
+   "expiry": null,
+   "price": 0.37,
+   "cost": 0.386317,
+   "fair": 0.42514007528926884,
+   "edge": 0.038823075289268816,
+   "units": 64.7136936764367,
+   "stake": 25,
+   "S": 1548.14,
+   "sigma": 0.8161488487452042,
+   "marketVol": 0.608531402445998,
+   "legs": null,
+   "paid": 1,
+   "back": 64.7136936764367,
+   "pnl": 39.713693676436705,
+   "settledAt": "2026-12-19T06:38:45.638Z"
   }
  ]
 }
