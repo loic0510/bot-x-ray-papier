@@ -1,10 +1,10 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-20 13:22 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-20 17:52 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
-| 213 | 110 | $152.40 | 2.9 % | $721.58 | 8 | $200.00 |
+| 215 | 110 | $102.40 | 1.9 % | $728.45 | 6 | $150.00 |
 
 ## Positions ouvertes
 
@@ -16,13 +16,13 @@ Dernier passage : 2026-12-20 13:22 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-12-19T23:08 | BTC above $46,250 | no | 0.22 | $25.00 | 5.2 ¢ |
 | 2026-12-19T23:08 | BTC above $46,500 | no | 0.28 | $25.00 | 4.7 ¢ |
 | 2026-12-20T01:51 | BTC above $47,750 | yes | 0.21 | $25.00 | 6.2 ¢ |
-| 2026-12-20T13:22 | BTC above $47,200 | yes | 0.26 | $25.00 | 4.0 ¢ |
-| 2026-12-20T13:22 | ETH above $1,570 | yes | 0.27 | $25.00 | 3.6 ¢ |
 
 ## 20 derniers trades réglés
 
 | Réglé le | Marché | Côté | Mise | Résultat |
 |---|---|---|---|---|
+| 2026-12-20T17:51 | ETH above $1,570 | yes | $25.00 | −$25.00 |
+| 2026-12-20T17:51 | BTC above $47,200 | yes | $25.00 | −$25.00 |
 | 2026-12-19T23:08 | BTC above $47,500 | yes | $25.00 | −$25.00 |
 | 2026-12-19T23:08 | BTC above $46,500 | no | $25.00 | −$25.00 |
 | 2026-12-19T23:08 | ETH above $1,560 | yes | $25.00 | $43.32 |
@@ -41,12 +41,10 @@ Dernier passage : 2026-12-20 13:22 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-12-17T22:44 | BTC above $46,300 | yes | $25.00 | −$25.00 |
 | 2026-12-17T19:01 | ETH above $1,460 | no | $25.00 | −$25.00 |
 | 2026-12-17T19:01 | ETH above $1,455 | no | $25.00 | −$25.00 |
-| 2026-12-17T19:01 | ETH above $1,465 | no | $25.00 | −$25.00 |
-| 2026-12-17T07:08 | BTC above $44,500 | yes | $25.00 | $10.96 |
 
 ## Ce passage
 
-2 nouvelle(s) position(s), 4 échéance(s) lue(s).
+0 nouvelle(s) position(s), 2 échéance(s) lue(s).
 - IBIT options: cdn.cboe.com answered 403: <!DOCTYPE html>
 <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
 <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
