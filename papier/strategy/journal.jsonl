@@ -482,3 +482,5 @@
 {"at":"2026-12-25T00:06:58.759Z","event":"settle","id":"my0uk1hsub7y","ticker":"KXBTCD-26DEC2417-T46249.99","paid":0,"pnl":-25}
 {"at":"2026-12-25T00:06:58.845Z","event":"settle","id":"my17f34k4sxa","ticker":"KXBTCD-26DEC2417-T46749.99","paid":0,"pnl":-25}
 {"at":"2026-12-25T00:06:58.966Z","event":"settle","id":"my1zv5s2jnyo","ticker":"KXBTCD-26DEC2416-T48199.99","paid":0,"pnl":-25}
+{"at":"2026-12-25T23:17:35.964Z","event":"settle","id":"my1zv5s2unxt","ticker":"KXBTCD-26DEC2517-T47499.99","paid":0,"pnl":-25}
+{"at":"2026-12-25T23:17:35.992Z","event":"settle","id":"my1zv5s2wrkk","ticker":"KXETHD-26DEC2517-T1559.99","paid":1,"pnl":70.01187648456057}
