@@ -1,10 +1,10 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-26 23:04 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-27 02:26 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
-| 245 | 121 | $22.06 | 0.4 % | $853.70 | 5 | $125.00 |
+| 245 | 121 | $22.06 | 0.4 % | $853.70 | 6 | $150.00 |
 
 ## Positions ouvertes
 
@@ -15,6 +15,7 @@ Dernier passage : 2026-12-26 23:04 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-12-26T23:04 | BTC above $48,500 | no | 0.22 | $25.00 | 5.1 ¢ |
 | 2026-12-26T23:04 | BTC above $50,000 | yes | 0.24 | $25.00 | 4.7 ¢ |
 | 2026-12-26T23:04 | BTC above $48,750 | no | 0.3 | $25.00 | 3.4 ¢ |
+| 2026-12-27T02:26 | BTC above $49,750 | yes | 0.27 | $25.00 | 3.7 ¢ |
 
 ## 20 derniers trades réglés
 
@@ -43,7 +44,7 @@ Dernier passage : 2026-12-26 23:04 UTC. Argent fictif uniquement, aucun ordre r�
 
 ## Ce passage
 
-3 nouvelle(s) position(s), 4 échéance(s) lue(s).
+1 nouvelle(s) position(s), 4 échéance(s) lue(s).
 - IBIT options: cdn.cboe.com answered 403: <!DOCTYPE html>
 <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
 <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
