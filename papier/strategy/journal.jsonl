@@ -498,3 +498,7 @@
 {"at":"2026-12-27T16:01:32.419Z","event":"open","id":"my61czr72vfg","mode":"paper","openedAt":"2026-12-27T16:01:32.419Z","venue":"kalshi","coin":"btc","ticker":"KXBTCD-26DEC2712-T49999.99","label":"BTC above $50,000","side":"yes","K":49999.99,"w":null,"closes":1798390800,"expiry":null,"price":0.34,"cost":0.355708,"fair":0.4046819461332608,"edge":0.04897394613326078,"units":70.28236643539083,"stake":25,"S":49937.73,"sigma":0.4950285462574135,"marketVol":0.33346130274126085,"legs":null}
 {"at":"2026-12-27T20:33:30.425Z","event":"settle","id":"my61czr7ieah","ticker":"KXBTCD-26DEC2712-T49799.99","paid":0,"pnl":-25}
 {"at":"2026-12-27T20:33:30.456Z","event":"settle","id":"my61czr72vfg","ticker":"KXBTCD-26DEC2712-T49999.99","paid":0,"pnl":-25}
+{"at":"2026-12-28T00:11:42.977Z","event":"settle","id":"my51193dgkz4","ticker":"KXBTCD-26DEC2717-T48499.99","paid":0,"pnl":-25}
+{"at":"2026-12-28T00:11:43.022Z","event":"settle","id":"my51193efuho","ticker":"KXBTCD-26DEC2717-T49999.99","paid":0,"pnl":-25}
+{"at":"2026-12-28T00:11:43.068Z","event":"settle","id":"my51193ez848","ticker":"KXBTCD-26DEC2717-T48749.99","paid":0,"pnl":-25}
+{"at":"2026-12-28T00:11:43.111Z","event":"settle","id":"my588sjy2yn6","ticker":"KXBTCD-26DEC2717-T49749.99","paid":0,"pnl":-25}
