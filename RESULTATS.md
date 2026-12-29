@@ -1,6 +1,6 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-28 17:11 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-29 01:05 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
@@ -49,4 +49,3 @@ Dernier passage : 2026-12-28 17:11 UTC. Argent fictif uniquement, aucun ordre r�
 <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
 <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
 <!--[if IE 8]>    <html class="no-
-- Paper loss today is -100.00, past the daily stop of 100. No new trades until tomorrow.
