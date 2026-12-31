@@ -1,10 +1,10 @@
 # Résultats de la simulation (papier)
 
-Dernier passage : 2026-12-30 22:50 UTC. Argent fictif uniquement, aucun ordre réel.
+Dernier passage : 2026-12-31 03:13 UTC. Argent fictif uniquement, aucun ordre réel.
 
 | Trades réglés | Gagnés | Gain fictif | Rendement | Gain attendu par le modèle | Positions ouvertes | Mise en jeu |
 |---|---|---|---|---|---|---|
-| 259 | 125 | −$154.65 | -2.4 % | $902.58 | 3 | $75.00 |
+| 259 | 125 | −$154.65 | -2.4 % | $902.58 | 6 | $150.00 |
 
 ## Positions ouvertes
 
@@ -13,6 +13,9 @@ Dernier passage : 2026-12-30 22:50 UTC. Argent fictif uniquement, aucun ordre r�
 | 2026-10-30T17:21 | IBIT above $41 → $42 by 2026-11-30 | no | 0.31000000000000005 | $25.00 | 4.4 ¢ |
 | 2026-10-30T17:21 | ETHA above $45 → $47 by 2026-11-27 | no | 0.28 | $25.00 | 4.3 ¢ |
 | 2026-12-30T22:50 | ETH above $1,670 | no | 0.94 | $25.00 | 3.0 ¢ |
+| 2026-12-31T03:13 | ETH above $1,635 | no | 0.24 | $25.00 | 5.5 ¢ |
+| 2026-12-31T03:13 | BTC above $50,600 | no | 0.22 | $25.00 | 5.0 ¢ |
+| 2026-12-31T03:13 | ETH above $1,710 | no | 0.91 | $25.00 | 3.3 ¢ |
 
 ## 20 derniers trades réglés
 
@@ -41,7 +44,7 @@ Dernier passage : 2026-12-30 22:50 UTC. Argent fictif uniquement, aucun ordre r�
 
 ## Ce passage
 
-1 nouvelle(s) position(s), 2 échéance(s) lue(s).
+3 nouvelle(s) position(s), 4 échéance(s) lue(s).
 - IBIT options: cdn.cboe.com answered 403: <!DOCTYPE html>
 <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
 <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
