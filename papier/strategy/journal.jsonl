@@ -531,3 +531,5 @@
 {"at":"2026-12-31T23:46:18.629Z","event":"settle","id":"myazov665wby","ticker":"KXETHD-26DEC3117-T1709.99","paid":1,"pnl":2.3005341076492805}
 {"at":"2026-12-31T23:46:18.705Z","event":"settle","id":"mybw3lvwfsxf","ticker":"KXBTCD-26DEC3114-T48999.99","paid":0,"pnl":-25}
 {"at":"2026-12-31T23:46:18.881Z","event":"settle","id":"mybw3lvwvprw","ticker":"KXBTCD-26DEC3114-T49099.99","paid":1,"pnl":36.4774758823862}
+{"at":"2027-01-02T01:22:49.022Z","event":"settle","id":"mybw3lvwgsoo","ticker":"KXBTCD-27JAN0117-T49999.99","paid":0,"pnl":-25}
+{"at":"2027-01-02T01:22:51.080Z","event":"open","id":"mydqm3pkxyj9","mode":"paper","openedAt":"2027-01-02T01:22:51.080Z","venue":"kalshi","coin":"eth","ticker":"KXETHD-27JAN0217-T1479.99","label":"ETH above $1,480","side":"yes","K":1479.99,"w":null,"closes":1798927200,"expiry":null,"price":0.9,"cost":0.9063,"fair":0.9403169595484961,"edge":0.03401695954849615,"units":27.584684982897496,"stake":25,"S":1540.41,"sigma":0.5252559333983501,"marketVol":0.6163612343159521,"legs":null}
